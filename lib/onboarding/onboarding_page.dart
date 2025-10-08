@@ -1,3 +1,5 @@
+import 'package:chateo_eela_2025/onboarding/login_page.dart';
+import 'package:chateo_eela_2025/onboarding/sign_up_page.dart';
 import 'package:chateo_eela_2025/widgets/widgets.dart';
 import 'package:flutter/material.dart';
 
@@ -59,12 +61,22 @@ class OnboardingPage extends StatelessWidget {
                           borderRadius: BorderRadius.circular(16),
                         ),
                       ),
-                      onPressed: () {},
+                      onPressed: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(builder: (context) => SignUpPage()),
+                        );
+                      },
                       child: Text('Sign with email'),
                     ),
                   ),
                   TextButton(
-                    onPressed: () {},
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (context) => LoginPage()),
+                      );
+                    },
                     child: RichText(
                       text: TextSpan(
                         text: 'Existing account? ',

@@ -1,4 +1,4 @@
-import 'package:chateo_eela_2025/onboarding/sign_up_page.dart';
+import 'package:chateo_eela_2025/onboarding/onboarding_page.dart';
 import 'package:chateo_eela_2025/ui/theme.dart';
 import 'package:flutter/material.dart';
 
@@ -14,7 +14,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       theme: AppTheme.light,
       title: 'Material App',
-      home: SignUpPage(),
+      home: OnboardingPage(),
     );
   }
 }
