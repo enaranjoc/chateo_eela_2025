@@ -1,4 +1,5 @@
-import 'package:chateo_eela_2025/onboarding/onboarding_page.dart';
+import 'package:chateo_eela_2025/onboarding/sign_up_page.dart';
+import 'package:chateo_eela_2025/ui/theme.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -10,6 +11,10 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(title: 'Flutter Demo', home: const OnboardingPage());
+    return MaterialApp(
+      theme: AppTheme.light,
+      title: 'Material App',
+      home: SignUpPage(),
+    );
   }
 }
